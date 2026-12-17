@@ -907,6 +907,7 @@ section { padding: 160px 7%; }
 
 /* ===== FOOTER ===== */
 footer {
+    --xsig-color: #fff;
     background: var(--gold);
     padding: 56px 6% 36px;
 }
@@ -1090,7 +1091,7 @@ footer {
 #backToTop.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
 #backToTop:hover { background: var(--warm2); box-shadow: 0 6px 28px rgba(201,168,108,0.5); }
 #backToTop i { color: var(--white); font-size: 15px; }
-@media (max-width: 768px) { #backToTop { bottom: 20px; right: 16px; } }
+@media (max-width: 768px) { #backToTop { bottom: 20px; right: 16px; } footer { --xsig-pad: 8px 12px 40px; } }
 
 /* ===== RESPONSIVE ===== */
 
@@ -1256,7 +1257,6 @@ footer {
     .footer-brand { min-width: 0; }
     .footer-brand-text { min-width: 0; flex: 1; overflow: hidden; }
     .footer-brand-text .fname { white-space: nowrap; font-size: 12px; overflow: hidden; text-overflow: ellipsis; }
-    footer .expertease-credit { padding-top: 32px; }
 
     /* ── Decorative (hide on mobile) ── */
     .scroll-elev { display: none; }
